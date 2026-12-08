@@ -12,7 +12,6 @@ convert_MPa_to_Psi = 145.03773773; %% Psi/MPa
 Strength_Comp = Strength_Comp0 * convert_MPa_to_Psi;   %% Psi
 Strength_Tensile = Strength_Tensile0 * convert_MPa_to_Psi;%% Psi
 Strength_Shear = Strength_Shear0 * convert_MPa_to_Psi; %% Psi
-% [OLD] Strength_Shear = Strength_Tensile/2; %% Psi
 EMod=10900;    %% MPa
 p=420;         %% kg/m^3
 
